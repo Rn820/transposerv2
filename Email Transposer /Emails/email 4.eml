@@ -1,0 +1,132 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1797579ejc;
+        Thu, 16 Oct 2025 14:46:00 -0700 (PDT)
+X-Received: by 2002:a05:6122:3183:b0:54a:9927:7ab7 with SMTP id 71dfb90a1353d-5564ee4b9b8mr1041182e0c.4.1760651160316;
+        Thu, 16 Oct 2025 14:46:00 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651160; cv=none;
+        d=google.com; s=arc-20240605;
+        b=J0W8vsCRR/fb8nO2HBg5h86sQwHq8HGXNF+I9Gmwi5SmMSPEoqvq7VMXDOK4xxSM5R
+         290jRZEjadVe/9oUriWmj2Mgy2WI76mjAWigPXzOXbQqqIsVRh9TKWUocuVZooFJ1URb
+         76c59pPbj9pponnxRMcK+1Sqt3Hu0BDaZ3DicliIuypgPdVgQLFcFIdf1Y4ykX8Laea8
+         YlDq1uHfpEIQbvLFXF1OzmljgEi7kMwBk0gib34R4hXRSKibuVHCOa+qe9EZmBeUT5XF
+         Jx154Iam6+6q57vKRlc1+hhPseQ1KYC7ZXEEML15ZcQYikqj6WReGAZ8+5y1DnN5DckP
+         TJKA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=vHQETzyLT0LS/YVZW0YfmACRG6P1k9etKD84SdZxZ8w=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=lpt6jXmdQERyzAf0PlSHKG0dX01wbYalXNCO4/nb3TB0BNmUfmZ2k1r2vXViRCgpV2
+         jqygRv37332q98v7JnVzVq6ObRpN2VhY+wuACNfodiG+Ncwe9OX6xGoP/dqAdsUyt2qC
+         6bMUovstMc0RKOdTr0pGJu72iJdp4sBIQ3nG+/6RKyZ21QOQfteQuCMf3ln/qgQBG5sa
+         Cds52wywfTL4JPq2bxR98Q0NHfCposwfRuo8dEevWTA/6fmp2dFMlyhoqEhhxZ9AHFQH
+         Lv7Z05mqmcPtdK0ZMF2A+r28JU2x655T9h62VAPAZkkkNqfOBnhlUquk6Q2UwVzAE9gM
+         UV3Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=SirrwfP9;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-5564156b8f2sor553950e0c.10.2025.10.16.14.46.00
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:46:00 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=SirrwfP9;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651160; x=1761255960; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=vHQETzyLT0LS/YVZW0YfmACRG6P1k9etKD84SdZxZ8w=;
+        b=SirrwfP9nAe0rqmV4ddiMpy7lbQejwsipXp5K3pcBw5tIMYE5LGySWFp/Aqm3au7Uq
+         MuIVVLi3AsVp84YkjR0KGG7SX1lvN70DU185BS7svJ5v18ykkrMf4b/7l+N4w7XYB0qd
+         cm+b2oxq2yfUnJ5YGdgbEZgM7ytWjHiStF34SsDASVfv2s2S750OCIblwNti3alCixJk
+         AnMEO5qRgacoiv+V++M+tpmAUbjGfu1YX9pIIwWaAN6vnbnBJ4DYNQQtB12sbmaj3m0G
+         7GNX7f19DySnuAv4bCX3KXjkVe/ro6r8DKYUY0xoUPYBQ6My8tL4T2iZNTAhL18xaWaN
+         7q/A==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651160; x=1761255960;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=vHQETzyLT0LS/YVZW0YfmACRG6P1k9etKD84SdZxZ8w=;
+        b=eX41fc/yNgOwFzepEBnnMZMZlZKjritmO1rI4RUX8NzCjw7HP8W5N8Uva+dDrJOU7m
+         qJ9F0FNFz534uyEscBguYBpnTmvHYfGEd9gLgsVLX7/JRqrPPF+0qHQkLKokYhmMi4Ne
+         nodoqcWXQJ6IpMlisTcC/tUAMhYWifs/TzfLev3skxjkMYYD5I0apbtvQhkYuhn2tR+A
+         Mjo8smSgrrgn7GBc7zWbwrGEeCeFOAgA1xOu8YqL5zpScMUXhErgww2XFW6RsCNfopYe
+         2vt6L6sB3TzCiwZNUhulCj4fFIl6WFlOJXsy+Y5vbPeTe7kP9b2PqXnKc0bKmckmCUz8
+         GBmQ==
+X-Gm-Message-State: AOJu0YxW0CAXdYBHj1W9PGFuyuB1HMmCR0+PnFC0qvaKnj6FMuOtiYBM
+	tHtemueq8gD73Tyv1y7dnHCJWVE24ExVjZPBIdJ7xub2Fh0ceNJ4HaVg+TbbkpVDXzZqSZeNbn8
+	5PkERItqQ+D/mCmgU3VyyvnkNEHCQbz0HK5Xz
+X-Gm-Gg: ASbGncsNWOqfR6ZN8x73KADzShU60Pp8aDCKM0+xlyG1wLCqB4D3Qf3+2LNzRvtN+yS
+	fIhn8dJY1/bL5ZZ29o5sjIFE60IyW/2BDE/Noy5QPjOx7gvryxKALzkbHQ6lUq4CsgBRyjpFbuz
+	I5KBfDCjY1k4DT0pRJpRpKuNasVdQFAPM19j5duIz5zsBXkKhiRUsyUc6ww7PcEKKWOWZZ/IY9i
+	q7TgKf3nEhm4hZ88Bhx9IWkYRQKE+SgN1g1G8gi67FC2xfyYZVHVmg0CnxwzA==
+X-Google-Smtp-Source: AGHT+IGYcValtc6QWTM3noKoa9zr1v3kzCxdABxJ4xvtZ/896daN+bOnTW+4L3D//00Gn7z0CabkTkWYVoRKp1l/cgE=
+X-Received: by 2002:a05:6122:91b:b0:54a:a5ac:5107 with SMTP id
+ 71dfb90a1353d-5564ef83f79mr947591e0c.15.1760651159698; Thu, 16 Oct 2025
+ 14:45:59 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:45:49 +0100
+X-Gm-Features: AS18NWAHExKfJg7WSxetrS0dU0E-LdCC5rwHdS1j0RwZjR1LZhKVkfsqwU4mHeU
+Message-ID: <CAFwu1xnZWyN3-TnQ=gaR7ZrS=wFewLShXCdGVjjBSt+q34Pi-A@mail.gmail.com>
+Subject: email 4
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000f282a006414d8a31"
+
+--000000000000f282a006414d8a31
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Here=E2=80=99s the latest on *19 Oxford Rd, Cambridge*:
+
+   -
+
+   Progress: *Under review*
+   -
+
+   Probability: *75%*
+   -
+
+   Summary: Pricing discussed; pending sign-off
+   -
+
+   Date updated: *2025-09-01*
+
+Please double-check figures before we move to approval stage.
+
+Thanks,
+Elena
+
+--000000000000f282a006414d8a31
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Here=E2=80=99s the latest on <strong>19 Oxford Rd, Camb=
+ridge</strong>:</p>
+<ul>
+<li>
+<p>Progress: <strong>Under review</strong></p>
+</li>
+<li>
+<p>Probability: <strong>75%</strong></p>
+</li>
+<li>
+<p>Summary: Pricing discussed; pending sign-off</p>
+</li>
+<li>
+<p>Date updated: <strong>2025-09-01</strong></p>
+</li>
+</ul>
+<p>Please double-check figures before we move to approval stage.</p>
+<p>Thanks,<br>
+Elena</p></div>
+
+--000000000000f282a006414d8a31--

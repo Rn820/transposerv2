@@ -1,0 +1,124 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1796961ejc;
+        Thu, 16 Oct 2025 14:44:35 -0700 (PDT)
+X-Received: by 2002:a05:6122:169c:b0:549:f04a:6ea8 with SMTP id 71dfb90a1353d-5564ef63d3cmr836179e0c.9.1760651075232;
+        Thu, 16 Oct 2025 14:44:35 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651075; cv=none;
+        d=google.com; s=arc-20240605;
+        b=V0YiySt4jz5Pj8ByDmT00pHyGxVnV7I+TGi88ENDf/89Gt/Myzx8XFvtLj9WIonkqU
+         t6oBDL5Teu+KLZ10gcwteURAek/7T3sQGyTUvsIUJxYBf2meQPg/DsAKxhaxPc03YlpK
+         CIMU4sDOPN1x58BqwNtoO1R23Q6yfaFesDjePKu5Q0UYhC4NmivSB3HoYKz7LWulDsvc
+         4UlckKz19A7+uHATpq+66Q34TiAyzwksP80TwkhijJTAyReYNzdsWb4BRGbWGeCKGyeU
+         +y1lIwr/wDhyl/98ggoM3njrF7xnmSFVRlNeZAXxYkIwimEWwoCpux+hvIl6Tq+YPDug
+         Goow==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=1L5UXBp3OCvOX4LCpdH2GOuht1q8RZvXSc5FsyZ/s2Y=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=GJhvReudgz/VXyp9e5SPjrAlgTY4pnGlNCIPj1+/w6kri8e0heiSaBixFfjIQ6pm4e
+         O3d3WwqHZhwMZsyJlRpPjtxTBiWUwwm6V0DeCWMWshQ+lTKjBOaBgqczcnQyiA5XChCA
+         5w3kRFzztMxWdBHksGt94EBbs6tC32/2BHSnWZf/mbLCuytRQoe/JffaqKHiMApo1Rzh
+         Vb6d78kLj4BoHnAeTRDUHKzx2NBhk/fhFi9Tf+UjLzYSy6zoHt4UWh0VICaXUrxmvd7I
+         RgEIN4Mfy6DGpYQHfAm2ecqWubzvTr3CaH78PdCiZBWb/dNI63N7BahM9RRt4Tdf5F19
+         oTFg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Q7uMsrqw;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-554e0692962sor1858641e0c.2.2025.10.16.14.44.35
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:44:35 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Q7uMsrqw;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651074; x=1761255874; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=1L5UXBp3OCvOX4LCpdH2GOuht1q8RZvXSc5FsyZ/s2Y=;
+        b=Q7uMsrqwTbgv3HCU5vi7sO78dmycefEjnlpGge6IRQ8ZGuJqgVz9xRj6LzD63l5Bch
+         0CDcmjk8XDe8vwNQSN0R9RWqzrth6f9w2t0GPK/1LffiZXy9SyOJem7SNWb40eIKln0x
+         QZb60IQGhEuHaqHszgG9aCe51JEc72bUNTHc54Vwsml4fmpgDozecRAcjm0l5LfwC9HR
+         ujiRmD2QQRaqX1fhdNtdXrvGcvNuu56bbgMIDxA3oRu+ZpCS+KAhqpMU08hljL+3pzSM
+         ICfRUpKRW6HqVdoX0t6J67qIXrFsoij2gKnXYnXk3D9w0BckEoE/yB/eD4qmw/GjypEJ
+         RfPQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651074; x=1761255874;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=1L5UXBp3OCvOX4LCpdH2GOuht1q8RZvXSc5FsyZ/s2Y=;
+        b=fpsY1dBJp/AEbIaX6J3IHMPvYFHRJk2GdLrijZFDFx6SeiitPS8zHNqSbBz4GqzJpR
+         vbtNegoouw3XQozfwyOleW6g4tPVdLRuqxiSqUaYK+7w7OY5zqQ+JSiwg/ZwVA+gl3qE
+         JfoxJcr/VA4oKhQcQXBXnmHQX/1ajxF47snNmIy7pGWz/IqSq1L4XStf4Er5hAuxmjgC
+         zWjUWAbqGbKaFxcbcuimYU9MxVmtPa79vUYiqUqKv1+3HQcSa2MGwS97hWA86r8Z+EOm
+         4NiFtrhbyUXt8UZNL8tpZNEFhHfrPHR0znw6lo00VC9NjHXYpNv+VQ9fGjSjmBRZu8PB
+         Aiow==
+X-Gm-Message-State: AOJu0Ywo9dYEBIlPEIqbmWQdLHLzxs05vopQvtX4fDoaEbJUpfSPjCV/
+	a/QDpvdUoYcTk3BtAGju40d3ZSm4kpfkppAGGLG5namZrbp89qr4o97lkUcu5snndRp4shO+ALL
+	WfUylH2eZUR5fglu9WXYADYrC58F6JvHMTf5q
+X-Gm-Gg: ASbGncvgjurGhEAA7bI/MI17PJqswwG5UoNPJrjDSBBiIqDJ1VQ7T8ryTyarc6Y9ULR
+	6qtTizQg0/7QWbl13+ms6WWBbFtF8vhGrbcQowRZVZjAz27/a9JmYf2y8oDscUWip25gJMXt101
+	VdH64PdgRdEKyNPR3EQg5+IrtQKArOFejR01Izl7gWzWrDsSwh8DonZdNPIbvmH0hAtLgG/gAit
+	qY08em9LaWMVZ8eEkaCLcyHqQTwYC4Q2W3XaMxT3jeJrgbO/HCzLEX+BEFZcVHinnl+yt6R
+X-Google-Smtp-Source: AGHT+IHkfYsYy41/k2b5clgtkjRkRVTuhVyulr5M1+4ObU+4q38iLFPxkwi9zBU3soxVgsOe9IYARfPcmqvjk/YF+38=
+X-Received: by 2002:a05:6122:1e0a:b0:53b:1998:dbf5 with SMTP id
+ 71dfb90a1353d-5564ee4275fmr781200e0c.1.1760651074638; Thu, 16 Oct 2025
+ 14:44:34 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:44:23 +0100
+X-Gm-Features: AS18NWAOGRPU5Qmpw0Tpk8vF1M5_CE-Wgh8NcVapvq_gnEq1gt9ynfojj_Y1Qas
+Message-ID: <CAFwu1xmxzSaMA=cSpSC0m_orbaKs8SFX97xqcQhDtF1ZO=y6ZA@mail.gmail.com>
+Subject: email 1
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000e0975206414d85d7"
+
+--000000000000e0975206414d85d7
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Alice,
+
+Here=E2=80=99s a quick summary of the current status:
+Field Value
+*Date* 12 Jul 2025
+*Address* 42 Market St, Bristol
+*Description* Draft contract prepared for review
+*Probability* 5%
+*Progress* Sent out
+
+Let me know if you=E2=80=99d like me to chase the counterparty or leave it =
+for now.
+
+Best,
+Freddie
+
+--000000000000e0975206414d85d7
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Hi Alice,</p>
+<p>Here=E2=80=99s a quick summary of the current status:</p>
+<div class=3D"gmail-_tableContainer_1rjym_1"><div tabindex=3D"-1" class=3D"=
+gmail-group gmail-_tableWrapper_1rjym_13 gmail-flex gmail-w-fit gmail-flex-=
+col-reverse"><table class=3D"gmail-w-fit gmail-min-w-(--thread-content-widt=
+h)"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td><str=
+ong>Date</strong></td><td>12 Jul 2025</td></tr><tr><td><strong>Address</str=
+ong></td><td>42 Market St, Bristol</td></tr><tr><td><strong>Description</st=
+rong></td><td>Draft contract prepared for review</td></tr><tr><td><strong>P=
+robability</strong></td><td>5%</td></tr><tr><td><strong>Progress</strong></=
+td><td>Sent out</td></tr></tbody></table></div></div>
+<p>Let me know if you=E2=80=99d like me to chase the counterparty or leave =
+it for now.</p>
+<p>Best,<br>
+Freddie</p></div>
+
+--000000000000e0975206414d85d7--

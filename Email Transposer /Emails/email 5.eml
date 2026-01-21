@@ -1,0 +1,117 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1797800ejc;
+        Thu, 16 Oct 2025 14:46:34 -0700 (PDT)
+X-Received: by 2002:a05:6122:1685:b0:54a:93be:46fc with SMTP id 71dfb90a1353d-5564eca4519mr794170e0c.0.1760651194071;
+        Thu, 16 Oct 2025 14:46:34 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651194; cv=none;
+        d=google.com; s=arc-20240605;
+        b=k/M+6KbH0vTDQca1O93mNuc6uGxsIXdUfU83dT4viXQStH5LeDDPXRPiAqg3F3XJmD
+         IJwAr2T/PvP4VFU+8Y3bWVnHeEa+oDJx63PRTeoGJxCa1wLXsLbYT100mW+AI7YMnej/
+         8vQgSk5BG7st0pxsdBWRCP5agvxG9Bi5W6lzcYzUSgsDEXXFycNlT0VhJXRStHNUbNlt
+         QrykuTiLS4EuackoPsdYhOUF7/FubWTFEbqztDvwufy+qJsNpDNcGCzOi9R70uw8vggD
+         u3Ao4nsmDaF4jtPCK/SmiPZdHBxbPNaD52I/e46eSgQKS1hYD2U0VVNsAcnj0ZVfmxX/
+         IfWg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=Q+vQlbcbcAQaaLgDQNmDELtbBW22S2tygclp1w5THVg=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=B/OD8SUiog8XABr1lLpLp9wsj2TD8wo1ZjjZT2PLtqY/ELa+OtfqQP4zFtwO1vuIZM
+         R6IppT7PP/Qhar6cPZJaxBImaiiuTK5NGLKUkkKywe7aCITkeD0MqTGVIzSy20uT9slt
+         w6VsH94O5aDIp6CPtpGwHfvhVyh+WsA2yfKg0MpIfUOOhd8Fd+Un2G8fQceV9oH9I1Xv
+         Tjkp9VbJBi3Ui5Aj21xvjaKhGDS6UseZ9Oz1o8VXEZGBnfI8I4wJMs2cF5ardbT7v7if
+         RpCJMeD8BkhsZMpY/7nxHLcmZ6JqCGNdXbK2FkRMmFVOCt57hWsn/IIavkT6Rrhna3YP
+         pORQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=gA7QK9pq;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-554d864bd08sor7877327e0c.7.2025.10.16.14.46.33
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:46:34 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=gA7QK9pq;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651193; x=1761255993; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=Q+vQlbcbcAQaaLgDQNmDELtbBW22S2tygclp1w5THVg=;
+        b=gA7QK9pqk5I69yWe87QLWMTz0Oih9gsVgiAC/saslAI4HWmI8XIEhsHHPnRzZX9nfN
+         ODp1JXp8uWNxPDUrCP6ihKWTko+QWUdMR2mESf51E4HtCc3cmtQMhCGWL6ZQdzKsjnVY
+         1SSilt5IL9Iy6wBa+MSIs5AG02oNEsgpV6gqZkcD0kKkKLnyK6RCTvVuf5zF0NeDNx+3
+         K1E0+V9rJfP2dgEKJ7ho4ho6xBrGeKbEl/JAVZV/ZPUmd2g2B+X64x9yKuzfkf0Xdjc6
+         z9qTaOAmKADZ/zRVxqI48at3sFfWVFRDFQ94HbySyT8Imf5aumU+DopCKo132qIIGKnC
+         KtXw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651193; x=1761255993;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=Q+vQlbcbcAQaaLgDQNmDELtbBW22S2tygclp1w5THVg=;
+        b=l0HZq/wKPVbmoCQKwGcYrGmk5RQ+SZgz3lyoC/mghcgfsZH0RDxn1/V3M4t7I5ly61
+         aGOTfzTPUfowvyPYb7FkPlpH7vMsgy1joz+KPrmXdaaK/+bhfI1t9dfvWfHtLxzdXlo4
+         Z+yZvgEKcTCqw8NhF57EulCFuiVdLA75c4lsb8b+Hhbij6D/2CTweOS3/F2eZT9cv8OC
+         i6LCfB7YrKyyGdzK7J3UDCc2w823jTc46w1Iwp0pyr+GhXeIc5Cq8/bqL1LEXIjhj5yR
+         zWHvtwzraMkuWzDVJLL2C/nrxop6Paz7r6A3GVb+J6uTgTfpPEceFDmvV0Pscm91eWw5
+         QSbA==
+X-Gm-Message-State: AOJu0YyIAXcJ8Xci8fALLL961wTR/3QEprOC5crzl8mpCYTHNxXGnVdo
+	sUkRHnWUx9K8kYsOR4AQC6YPfQiBfBLLFdZSzQBcKDSOeXJr0ohSUILHbS2XH8ln8YMonGhHZiH
+	g6ID22VYT5RTjWCygcL4JhI3fYHp4GEBVwvkp
+X-Gm-Gg: ASbGnct43jIbfzfQyU5eAdpDeJfSBdEsuuPi+UAay/Bbt0FPO9UYQVE6FvZrSkEE6cS
+	sri6KyArCiXTmZvbC+kQC9pffpN9OXZjFaJL8bH0fhZwX6BQbl1mdlsy7rTLt/TI0l/PwTvaydD
+	puEt5ekmLGg0nK1mOoRw4iG2nOsiWRdB+qvW9ZaaXyekiqPkXvur6Bcz1i8Rv+D1cEtvSBRcBvJ
+	SNwqHE1xHVEw0FXvik5xLCmhQvQsjbe2gXVO8hPhNBO1IZBpC50A8/EYUPtky4SRhNywl0Dq5Hn
+	eSmNraE=
+X-Google-Smtp-Source: AGHT+IH3IxFxu22y4XMaLl9MS8isUqMNwIIh29I9h3SDZJ/2yi2XSid/kt1C4Ipttrom6XXMco7l03bzwIwNw168LLI=
+X-Received: by 2002:a05:6122:92a:b0:549:f04a:6e9e with SMTP id
+ 71dfb90a1353d-5564ef4a1a3mr866366e0c.13.1760651193515; Thu, 16 Oct 2025
+ 14:46:33 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:46:22 +0100
+X-Gm-Features: AS18NWCYzLdeUtaiJaAzrnznxNFPrJahG6zsPmIp4AbYP8yzrY_GY2T_87cs8fA
+Message-ID: <CAFwu1xn_RRns+DwyvetNmegfmDTctOnguEP8S3KOK0qea7dLCA@mail.gmail.com>
+Subject: email 5
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000f6802e06414d8cc5"
+
+--000000000000f6802e06414d8cc5
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+*Subject:* Completed =E2=80=94 33 High St, York (100%)
+*Body:*
+Hi Olivia,
+
+All deliverables for *33 High St, York* are completed. Final probability:
+*100%*.
+Archiving this by end of week unless otherwise instructed.
+
+Nice work getting this over the line.
+
+Regards,
+Pavel
+
+--000000000000f6802e06414d8cc5
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p><strong>Subject:</strong> Completed =E2=80=94 33 High S=
+t, York (100%)<br>
+<strong>Body:</strong><br>
+Hi Olivia,</p>
+<p>All deliverables for <strong>33 High St, York</strong> are completed. Fi=
+nal probability: <strong>100%</strong>.<br>
+Archiving this by end of week unless otherwise instructed.</p>
+<p>Nice work getting this over the line.</p>
+<p>Regards,<br>
+Pavel</p></div>
+
+--000000000000f6802e06414d8cc5--

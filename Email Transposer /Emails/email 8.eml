@@ -1,0 +1,107 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1798213ejc;
+        Thu, 16 Oct 2025 14:47:42 -0700 (PDT)
+X-Received: by 2002:a05:6102:c05:b0:5d6:214c:354 with SMTP id ada2fe7eead31-5d7dd555685mr737308137.5.1760651261923;
+        Thu, 16 Oct 2025 14:47:41 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651261; cv=none;
+        d=google.com; s=arc-20240605;
+        b=akXvltHLpf3hG79LXkVft1AlBj8q7neT+mOj119BT2LZ8ZguPgPdMpYFrUIJ/phxQD
+         wLTvqnqLtkjKKmFuSPZMGz0uvz3lGrKENJddBAOieidGrhbdlAnZYaiCMcd2iWsld9pz
+         WSYqCkI2tScW58vCTNSG0D+Kzi+TUTO5q5ymUwLztifYAxo7ZxH0eqpqQd1d3M44nQ+u
+         CbtezV3UUsjk4CWzx5IuttjhbR/zFOjDs1tMsGePVkQi/axiD86e8Kc8ekbpcnVmlZr9
+         kdJWBGeCEvEsIXJ9pdUxh1SyZIs2mtSWETkGE5CoyWQklkA3FVkbE/OV9xGpPJN22ssK
+         az+g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=nqRohx4xhTd4Guvpa04NnO+J3wMtKDHh2cYSqGUUV1g=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=H37WB7u9VHSNFuWFusR6wiFYKpEWrxueZ5iJTlAGKDXdCdIdxjSHMNkNdbVt+kOpla
+         zXpQek0YD5ggn5CXxeEh0eTrpuysD/JzkILQts4twWsd4u0iITcF2idN7Ms1horCBdKF
+         r5GFBIHkeKc2+CVJu364303lZc0nL77oTHtlYtACekq+zV4ESoJY7fh7Yx9DOLpEL89L
+         MKYa4cLb83FYBDr2zTx/u4evxxWRzEDfJWspoUlNOotQWTu1fr2k2Jlju61zGNUfRkCc
+         6sqCRYMFL2O93QkZE1Y5HkyAUMCMeevYHZ+ZPWIIc9+iq10ZHjfCJE8HzCT7DBH1ozoK
+         n0pg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=HIAAm8gQ;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-554e66a7536sor1698229e0c.10.2025.10.16.14.47.41
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:47:41 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=HIAAm8gQ;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651261; x=1761256061; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=nqRohx4xhTd4Guvpa04NnO+J3wMtKDHh2cYSqGUUV1g=;
+        b=HIAAm8gQQOwLC4EpR/egLUwz1VShNVeyy63dfNdxI+NdFIH/9yyRlbQVivJMjoJ2Fj
+         7/+GhcKHEWt4CYHbqpvmNMk/54oT2fmVQIDDtcWy5I/Px8uZueqvZbUqjKT/zXnPlVzW
+         JJxuuC3c6DYTj6rCXMrN3Zu8BugOyu6pBvWzvHqEj8VjG05PyXj/5ebtGSeIIV5WWDH3
+         WSV7E9FqBeS1t7xc2O4UxaYCGlWmC38JsG3DSKGopi6Rj+q+TB108fvncfd15MmPosfO
+         0KPTlIXkk9BLmDuR6XPsomjnnLGC4T4fM0tcC2YPT6Tmi0LoKuPiRYhlhf+/7tt1nElr
+         2WpA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651261; x=1761256061;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=nqRohx4xhTd4Guvpa04NnO+J3wMtKDHh2cYSqGUUV1g=;
+        b=DF7lrkgId00z1yrE4PKV/rW+Q5XKsQ5VLyE3qL8+PTJ8Ric6qeZDuCphICS42hrUOc
+         imZUiA9kSRbjuHQ4hdYbBDj3g9dZHw/8H+KUkr/noGCBmdssZ5J/mIqJ6LXd+eaf7nxi
+         jmgnkNcqhtgrRNc0n2qMhTHHmL94gbrC6iHKA2HufK+f7Y8v7iGYcHcwDQB31RJ3fKsq
+         6Fww9GRWFxSZ6AZSzKQb5sgzGIsdFXT2oxFM0jP0DWGWiAgWY0yT5zHjaYGURfozC7/4
+         FfSI75NMgVqRN/LPERBNMLI9yqxRd8Ihv2HZqXAIzaxLdnf5IrolvGrWRlcFfnuSg+n6
+         fmmw==
+X-Gm-Message-State: AOJu0Yz7a83IsPv08GfBRTVm2jxtq9p3OaXQBQYSYRxbBoHjqWtGGPZr
+	fhyjD6CtpXekPwRHbiLzQfiPfhuF65+j/AoAQ5QoCDX433fLGTjJHz0W0K0IJDe3iQDmZE1oDVf
+	DxsSeBAyqTioU9Vy4UNZwERMTQ8R7x4yTGH5l
+X-Gm-Gg: ASbGncshrTDK4YIsnEgzjXGuzAQplAhhCi6dJmlmSUGpn7IL6YGVjVi6fA3buh9PJir
+	qupK+tM8lJ92fgi3+phgjBnF4Our8olGwqETL+SdzsSvLQbCVB1qnFkBUNwM0I9Hq2TS5r+eTPZ
+	A5osm0nAmGUuOOiA0J/KnXPBm3gkWrxQTtz028Gs3qSlHyf4OohgEkGGFX3wGcZW67s6K0LP9b7
+	eL91xfn0sLaEJ/PknN+DZUQ7GFP4jvNwSdcDQ9IMNThEtyA5hs1ay2OmRP7yyOekfdpZKtn
+X-Google-Smtp-Source: AGHT+IEZkyIy/3JbfRHEf+fGiUPmZRHKfxiQt0I+2qqPw+76PR4tox6gXTWbPF8fMtZOMeYJNIqoPlT4l/dufqKvcMs=
+X-Received: by 2002:a05:6122:178b:b0:54a:a178:3c9f with SMTP id
+ 71dfb90a1353d-5564efb234dmr924640e0c.15.1760651261350; Thu, 16 Oct 2025
+ 14:47:41 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:47:30 +0100
+X-Gm-Features: AS18NWC6Fim9WcFEy440LnQEySniu4FwZ7xp7Hiq2NDOd4aXXCdcl2fzGyVFxVw
+Message-ID: <CAFwu1x=ixa0_dSX44J7dSnqHc7afOA_=hwzGrGQG8N8DZfCxZQ@mail.gmail.com>
+Subject: email 8
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="00000000000001970a06414d91ff"
+
+--00000000000001970a06414d91ff
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Elena,
+
+Unfortunately, the *Station Lane* opportunity has gone quiet. The client
+pulled out before confirmation, so this one=E2=80=99s effectively *dead*. I=
+=E2=80=99ve
+logged it accordingly.
+
+=E2=80=93 Freddie
+
+--00000000000001970a06414d91ff
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Hi Elena,</p>
+<p>Unfortunately, the <strong>Station Lane</strong> opportunity has gone qu=
+iet. The client pulled out before confirmation, so this one=E2=80=99s effec=
+tively <strong>dead</strong>. I=E2=80=99ve logged it accordingly.</p>
+<p>=E2=80=93 Freddie</p></div>
+
+--00000000000001970a06414d91ff--

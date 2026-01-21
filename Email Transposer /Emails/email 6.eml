@@ -1,0 +1,110 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1797966ejc;
+        Thu, 16 Oct 2025 14:47:00 -0700 (PDT)
+X-Received: by 2002:a05:6102:26ca:b0:5d5:f544:a88e with SMTP id ada2fe7eead31-5d7dd5ec4e3mr806814137.35.1760651219989;
+        Thu, 16 Oct 2025 14:46:59 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651219; cv=none;
+        d=google.com; s=arc-20240605;
+        b=L8TwxlYUADJqC4HUL/oa5QOFNloeADgvq0lsMDHWDhC2tRsA9oODuJxWJaK5sIEvMh
+         t/pJ6e17rxeuiu93fLBVi7F9MP/aBDJHtEILRUd7cG4Ms2y9Ss6l7yvntjAGNhkz9mzo
+         92LdLY0S2dnI8VcCFoTGrVH+156zUmVQXsu09SXhiJvaWJi1C/kAgWOoROBmiF2cQ6mo
+         bwtCgZdLWkuDRemCGP4ESpsKNAdyIBrEMpfMZefhdv8bf0O4kLIMTD7SkjT1ngZk8Fvz
+         Y+dHLBKLSGlCvJFZC9CWv73qbOpgg+gRaSNrgLiE2+IqGyKztcwsyGlPqjwgBHM6hZ5t
+         e0Ww==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=ujIqi7Yn1LCp5TcYF/lp4SxAzgHZM11pC2VOfjSTnaY=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=SsMUOvE3hwJ5+AR//Jz0H3NrI+3lu0aRb+G9aQZSQb4dFNZUQMXq+CmUPatGkudvfm
+         Nrn25Er/rbTlwgDD7e56GaVbzG53SrL1y4f2BJ+9jwqaBs/2XC6v1I/adEBMqPSY6CfJ
+         Pz7+nrE4mg1jw5tsb6UU4frFsUwS2H6mQMVTRyxfmzzmG5DQm6NfHKYo6pkHUtNUW5jW
+         JzquI6ercWYYIzfU7XicbxmJPvJF5Oiqkk34GXRY1Tbc4XVtERqF2Tm1eTCINONlzkI9
+         JKtPwfWhvoHy5aRdPh2/BHoi/vHL1F63uqPJ5f6zKFPCyXEwsfGWmyHikj+tjVpqgHkL
+         pqOQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=jxx24W5K;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id a1e0cc1a2514c-9310488d89esor445945241.1.2025.10.16.14.46.59
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:46:59 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=jxx24W5K;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651219; x=1761256019; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=ujIqi7Yn1LCp5TcYF/lp4SxAzgHZM11pC2VOfjSTnaY=;
+        b=jxx24W5KAnAnwhI4+v1wflNzT/O8/Hq6fAZBYX4kL5VDZ2w3PfHomMcNPJryfga2Nh
+         7qIY0U4+RhrQJuCGfkHPxtPCW18VqSrg1KuEDKhLWXg6eG8kR5gYvhd334qgE/WwEMVf
+         2mcW1CYJwaDFVfDO6a3NzlYc86XbIeN4N/GSWNI0t4CFOjr4wlR/HZMuzXb1D6nb7U7b
+         9u3/4suKqh+x10hF/UkM7sTkMTgrWS6WhMSOaAbCIRGzyOibAKwXnKZ4wy+K70mXEb8s
+         oPNs3vFdD8KNrg6eNuDBOh/5McDeB5z5LWcAO7YWZ+MYpOpWQUSqF7xSKDpqhSjqgfCT
+         d4sA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651219; x=1761256019;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=ujIqi7Yn1LCp5TcYF/lp4SxAzgHZM11pC2VOfjSTnaY=;
+        b=Y/opyfS8WF7ZPjfA2EwbqvBjViyf4wzXXWr8iail43BzFIpBg+YS1F3R43Opfj0aRr
+         Z0EB1rHqMvYxeQmbWKOJssBtmnGlDmXWO4d3mcOWp/hZZ5km5a+WMTsV8h+UkRWBTRXZ
+         eMK23nCepVOvLqs3if7kBgLvFXCFAV8Vf9QHp9WqJDveiczyNMK8pAd41pW/63LR4hTz
+         dk/FHBZDIy4BRv237dDThx0r6jZupnt6TxPxeF7Q3Nl9YTv729BK+N8cnzD2rUMZSmu1
+         KPZsb1pB2wREOufgQS5DOWcBfygUAYMiFE37Jv4NHJIyOjZaeWFhlQ1dLn8REWtHLAAN
+         ye3w==
+X-Gm-Message-State: AOJu0YwfAVF6uT1VJUtOlU3MFIDKbhDGD9WoA22GWVwvVQPlcvg46VmY
+	ZR2BF6KYGmDj4XKUnJJ6EL6PrANpzZm7EQC0/nEN8XTkQSGrLuoyi4mOxgOJWQVl6Ty26mFCiS2
+	23to7/n9sIjWcCmA8GGm22zbtC4QUPofpzYkz
+X-Gm-Gg: ASbGncs1Y94WD5cTy4exXcsG/hjcTmm1rBh7wqarhKzAMzjdSnXNViyWf56g/FhZaIs
+	Mzf+f3Cl9NnHPa6dQyHybgPbR7ofrMGvq0G7wCMdkdtCXzEWP1nis1qSkfTPLq4bhcDlwnb/A7/
+	HULusGBauoAA8jZ0uQvC0Srj8wy1cNjkDTri0go1y219giE4QIO47NPH8UUr67ERkpFrNH0uzLt
+	VLzyRq6mXurHbCqrw2JOkAogIYIdCXGQYvnP4//rVYkxXI8/wjpW2lKSeQf0HDSyqN96HBc
+X-Google-Smtp-Source: AGHT+IEvWPRJnJVB4+Ecf1AiKq6iC1c1028fr5ssZTpdjZuceUH95wGExXXYgieAKo9g7vU12SvFhnNV+13iRNCoWEQ=
+X-Received: by 2002:a05:6102:41a2:b0:525:33a9:c71 with SMTP id
+ ada2fe7eead31-5d7dd5b9dc5mr785698137.24.1760651219299; Thu, 16 Oct 2025
+ 14:46:59 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:46:48 +0100
+X-Gm-Features: AS18NWDu8tM1d0K457Lq9CF5GzNBZdEkhGVVtRfsB0KtkYvuB-pnKJeMssLn6Ag
+Message-ID: <CAFwu1xnYm6PO4VkSo7FOY186H51Eba++b5i+zH78ByHJ=gxebA@mail.gmail.com>
+Subject: email 6
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="0000000000007ff0e506414d8e64"
+
+--0000000000007ff0e506414d8e64
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Riya,
+
+Files have been *sent out* for *44 Market St, Leeds* and acknowledgement
+came through late yesterday. Let=E2=80=99s leave this at *5%* for now until=
+ we get
+a formal confirmation.
+
+Best,
+Noah
+
+--0000000000007ff0e506414d8e64
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Hi Riya,</p>
+<p>Files have been <strong>sent out</strong> for <strong>44 Market St, Leed=
+s</strong> and acknowledgement came through late yesterday. Let=E2=80=99s l=
+eave this at <strong>5%</strong> for now until we get a formal confirmation=
+.</p>
+<p>Best,<br>
+Noah</p></div>
+
+--0000000000007ff0e506414d8e64--

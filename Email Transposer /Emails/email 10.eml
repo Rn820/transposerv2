@@ -1,0 +1,110 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1798431ejc;
+        Thu, 16 Oct 2025 14:48:20 -0700 (PDT)
+X-Received: by 2002:a05:6122:91b:b0:54a:a5ac:5107 with SMTP id 71dfb90a1353d-5564ef83f79mr948703e0c.15.1760651300116;
+        Thu, 16 Oct 2025 14:48:20 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651300; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Bo4eRSM9H8hZxZJTiBry154feQ/SRGfrg8NfE5R3faafkevsU1lSLOxMIyJcUj3BI7
+         PanXF+wboPmCE5Dyf9VLNbOwQTVuBZftkwNmmxE+dBe3k1ZKz31d3TLTBgaQOO04nwIe
+         8plf3hQDiDTeVB+YZgZjxwviZUkdDfI7TGw3oS1EoZq3uZEZCt0rkl/xPe75utJjhguy
+         oxr6tg5kl1i+X6H4gVMuwx/SKGnDMzXPFJXpZbU4kWigVkXc58oM2rXzuXB5CL4eJscs
+         zFRXRh4CqpYd9qQtS8aKv/PyfRMDXvKJRhJgQspE/mhfjNIORtdlzCB7yA89oaD0dftB
+         SLwg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=eID8Qyo3EKOlTCxPCZ58E2KV2S2J10rnMSAhqbhqUCg=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=C9xmK6I/MiiIjKZIbNMu9UX/zgrdu7/N9RrQ75Jy7EFrOPLg4r93M5mKv8Ew2BdRos
+         3nLlen6L3Da9Usd4a8tGks/ATMKQog4JaMf8hK5u3DSvh/y2t0CDRhDiZqds6aTEmDQd
+         k7L/8Z58QY+bZ+vo67eHTqko4HLPaDzrSiKxSMabjPhdXvF1AVQIvOmCMiO+YBh3/aBG
+         AkSRX2M48gzPCRdJjnAougxqmGTBfJFE7sdyOTiDFK233L3A0jkG5/3fgsEwezJxdCQW
+         lSA33NSdgxe8VT3jfpi/QkVZ0s9xl0wxJWtIMa9jCHu9SE7bUsH2bkrTepYX/FKLdAy0
+         JZBw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=V0oM1Hvt;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-556413f574dsor516358e0c.1.2025.10.16.14.48.19
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:48:20 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=V0oM1Hvt;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651299; x=1761256099; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=eID8Qyo3EKOlTCxPCZ58E2KV2S2J10rnMSAhqbhqUCg=;
+        b=V0oM1HvtjSrDXOihjNgmepSy7mdDh4rrYEsEbzCLfaZtXDuFACtog8emMzjIHcy+JE
+         5zG/UXyuOgkc3pqhAk5Fdx3Nal/jpUQv1B6cqBxwphy4ZNAE1c7RTt5JHdcVZKCkNd21
+         UrFLQniURiXZfd/n/xJeZilLOR7NEAtXwzm239zI9WPcg8acB/H7+uWTSxFtAsL/3erV
+         m+ksLt1R7fpwum1XB/TzHAvdDwGhXW8OFsitXKgCy56p3BBvlSS3KUc4z5U8dcKMYYFa
+         22+C96EM+FkmkV+5I9wp29slH2ZydEaPU//yF0gowv70IQ/FgtrCLdQI9iQc5C0I/TN8
+         SKcA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651299; x=1761256099;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=eID8Qyo3EKOlTCxPCZ58E2KV2S2J10rnMSAhqbhqUCg=;
+        b=qJ9A8rj2Jvsh9Euvxsl75m1h4cZwawB/13o1SN+tcUThIk0ifZ5FK2r1KxYkNrfzRb
+         bhJcieoh4Q4nQxFRWPhx/d5F/xjz5nKsGkBUFdm0IpdBH/oOH+00u5YsQABEKwcmCoWm
+         Oz7YcheYaeGECLt8bnmbM4TavRFuVjH+rB481K3ePe4oMlYeTdT4deyt6qI9OYkmtZA+
+         DdaR6cHUJnPb4fZp2Q72DJHwbjxGXUGNqd+CaNR6/Xhcb0ZZurbwoJjZdwiKI1aYHKHf
+         awE0mIhznb3i6abrkWhWpZdrtDKZG66jD5PYMANxdz/NCw7FBj3udm0P0a5GznugLi2H
+         Q3OA==
+X-Gm-Message-State: AOJu0YzAnnLbkBqvTkdDGO+UskyBYYiZwBzVDEc97f5JSqPjjnXDQGHA
+	7TpaFO1AIw+eSUPadu3rS6XE3/sbTWTcPbaHxa9q7q7hcKizRZxKY70wD+YZUWW1ULTqEExCQOZ
+	SUdw3KrSg0AvM+hI3AqnDvoDyngSr8nV9S0li
+X-Gm-Gg: ASbGncvsnbaE/atkIMZxbXpvv7viCE6+l7w8blQhIgRRjYmYiU699hBjnimHAzHXRT0
+	DO6LPknULif70Enh4AyLXDDNG0SDeqYUSPRG6oY9iS4Dlesr5Ge09OuEPJEuydbLu3PkM2242bC
+	sz8+e8D58MgdDcxxZBY6qPbO+L8Uwwy+9XbjIyIpFIF1Kxvl3yh4/ju/02CMDIptHVWDd+GC86Q
+	wnO4oaN+ue3EmkufTRnYvVfz44gGS8wBe+gh485G/Sj4Gu0pwt+/j93aFlXEw==
+X-Google-Smtp-Source: AGHT+IE5C3vCJJKEG8DSzimY04ppI8e+tgN1orskT66fq9awHb+up/ucK4vQxg8T0zjyhrV/6G7LVqdFIY/MOq6rRC8=
+X-Received: by 2002:a05:6122:4584:b0:531:19f4:ec19 with SMTP id
+ 71dfb90a1353d-5564ef309famr913780e0c.9.1760651299463; Thu, 16 Oct 2025
+ 14:48:19 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:48:08 +0100
+X-Gm-Features: AS18NWCdeMH4vLdl72jpuG-PPLM8v2PV78W7gZzKLAdDsJkN5JSookQE8frbFfo
+Message-ID: <CAFwu1xnyrh5L=uMWCHF5+QAt5pSWbvFE5KTtaG622H+yRKzOHA@mail.gmail.com>
+Subject: email 10
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="00000000000047255406414d9386"
+
+--00000000000047255406414d9386
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Olivia,
+
+Everything on *Mill Lane, Glasgow* has wrapped up smoothly. All docs
+approved, sign-off received, and the case is now *completed*.
+
+Let=E2=80=99s mark this as closed.
+
+Best,
+Ben
+
+--00000000000047255406414d9386
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Hi Olivia,</p>
+<p>Everything on <strong>Mill Lane, Glasgow</strong> has wrapped up smoothl=
+y. All docs approved, sign-off received, and the case is now <strong>comple=
+ted</strong>.</p>
+<p>Let=E2=80=99s mark this as closed.</p>
+<p>Best,<br>
+Ben</p></div>
+
+--00000000000047255406414d9386--

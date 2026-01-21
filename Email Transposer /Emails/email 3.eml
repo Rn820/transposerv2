@@ -1,0 +1,112 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1797296ejc;
+        Thu, 16 Oct 2025 14:45:20 -0700 (PDT)
+X-Received: by 2002:a05:6122:179f:b0:556:4136:40fb with SMTP id 71dfb90a1353d-5564ef3affcmr754832e0c.10.1760651120052;
+        Thu, 16 Oct 2025 14:45:20 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651120; cv=none;
+        d=google.com; s=arc-20240605;
+        b=BV6EVE6tqQb37ViFTTsmYhN7CY6P2eRm6Mt1eejkNevqaHKBFDzRvyWk7ks1wEIsTi
+         FA70dnpvCBoSU26DIR/bB5Vx613w4C5oFDJQSNC3laDOjrt2OYdZxiTgj8WpaNlwvxPf
+         Vo1GcG8QyjD/uRqHAZ9XCzrqUgRIPdL/GPZwon5gaY5Z9KSu+7sl92Zb4Q7gB4M08/2h
+         Z7PWAFyPT9PlxROEDWKXJwIx11bfXD/q2K/RYkhkB9x740zE7gZ1ebcwSDyy1FSbA45D
+         dZ96AQzP3/kVQ5bXZqjMA8EUbrUMCWw/ijIjeC93DxaW8tSsNNb5zJulm03PO7jIFnRA
+         F+4A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=OuFafp5raBG+CiucKyetMHGJR/2cGqLZJyEejSlHWD8=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=Dr86YOPcv5r3Q03MUZ1WpDXr98EdD+C5EclPVEkRB57CYeDI08La+rgwEqDXO8yF+3
+         m1aBYWSxxupm+tXopzBLAPf3VVq2nt9jTa2zeGZiLSiP+sg3mu+eJ1jlgh14K6T5DLQG
+         0dnOiKNTPWT7IotEghzreRSvzuAmPRT1jbJZBEVqo/xMB4MgC+3FctwPIWIlY5EbC0gk
+         5h9x2SVbFJt6dDEgi5Dv+eFEojOFh9Jn8RBsphcm0qCfxEYBQbgfMWgzCAWnyKjrMp5v
+         LUKXCE/CRUW2qKwAa+Bl0SoCKggFkQ7/oVZbptOY2y2ZDn7Fc+MDmCg6BJ/VmFJbvPj7
+         dw3Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=j+dsYyjw;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-554d868150fsor2615701e0c.5.2025.10.16.14.45.19
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:45:20 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=j+dsYyjw;
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651119; x=1761255919; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=OuFafp5raBG+CiucKyetMHGJR/2cGqLZJyEejSlHWD8=;
+        b=j+dsYyjwNqjwMLJko1sn3hP0zwziTzkIGwiNBzBdss6+Yj6lryd2s+QYpXjd28QMw5
+         iNEXov4eHDE9/udliHuccU+YsOwam1sIbJjZ292yP6Sb9UovdkAzY8D2s86mfi5rrI26
+         l7H04fX93U5wLatcW7CzQe1Sh9hLdIU02A4reJCqQZzDaQmCTHzNRq4VxDncbJA4KpyO
+         ZgNmzkTSsdWuffHLc1BlfaNvcyNg1fbnib1dZbs806fCYz/0G+sdjzPP6IZ3Tg4X1HEb
+         n9WIAA9xl3vpSIhpzGlqyE26ICFyGkapDl3+jE+BGo2zTUBbdlVvQ1SRQu7IqZnJHT0B
+         wcTA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651119; x=1761255919;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=OuFafp5raBG+CiucKyetMHGJR/2cGqLZJyEejSlHWD8=;
+        b=vYsTISzUEnxgGgfo1KVTi5ILY6+Etz+Nid5eDyqbpu7f694lbZqDHHRPRsS7/Nt5tW
+         lxYL0lQJ70thsfa0DZhpNjl43AJih22QKz7DeakQqwNwyB6wK6WR3XL1BWgKW6CCWaDd
+         XlEIls/C1bg9N8+fQNoAGMYzViH342v2RfUXHZtSIN27J0mmQo63+6ClWBdhD2sH/I5O
+         Fe0czNv7/cogo26AfQVhjBqSNPVgYVAJ5Z3G5Vy8q9GG52Xvf6T/Cq5FQ9leRdmG6/S9
+         HLd1OwzEFefdUE1j8rhiCO0WQQNiWt3vIRKSNCYcD2qcfsr5LtakC1d8Iy5t8S5u+X4m
+         kEPA==
+X-Gm-Message-State: AOJu0YzYC6VbWe/dMSxe30Zk+LCIaoljVpOOyO/bpJH4kXzTgRear92e
+	x2x9WaZA2FdVn1LuOP2fTgqHx/N2kO8MGb4nLu6YJH1UORPsNksnb2bbab9iMAA23s7rvDs0SjT
+	aw+8lIAm52YyDpKOrGdMVC/7z/v9E6mQZ2NtY
+X-Gm-Gg: ASbGnculceMpWTQ6yxhceQ7s2TXA0iHeZF6RoMO5avNZ49KVyHsMh3El6KhoTWDnoX/
+	r6J4mKgYyP/Q5l7iV7hCjiDLiYDmnwi4KLBMNFyNZKeyeDAl0fEMT2Z7uAJQo9c3TPMBXSBOalS
+	kgKqOqIsYGrSkA1VmAJrGt7DIyC47uncFF6XXzMR5wHm/DA7dX907mzbsCWyLQmmcGNGai/psbM
+	q6H25gVF6+jRTyPd4eph/cm2bOZSY1bEqADhV3ciw8VcmrOjwzcFuo4Tr7XaA==
+X-Google-Smtp-Source: AGHT+IFHBO/lba1IPPyysb+BNYTkquE1FYhhZ3RnCgVv08alHXvxISrJMDeH7X4flNSn0hnyIGtmqon36R9qjapi7a8=
+X-Received: by 2002:a05:6102:b0f:b0:5d6:36fe:2c8c with SMTP id
+ ada2fe7eead31-5d7dd53726cmr713939137.13.1760651119452; Thu, 16 Oct 2025
+ 14:45:19 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:45:08 +0100
+X-Gm-Features: AS18NWBUWeMyGoD_27DPzOSf4TlhPklKzPItMGTYXfxXyrkhs8_-VYiuzi70-d8
+Message-ID: <CAFwu1xnNnLduqaXLE=3Qx0Wu9eGJj-N5syNC44Qpb4Xan1ymig@mail.gmail.com>
+Subject: email 3
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="0000000000008c664906414d8825"
+
+--0000000000008c664906414d8825
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Darius,
+
+Unfortunately, the proposal for *87 Victoria St, London* has been marked
+*dead*. Counterparty withdrew before documentation.
+Probability stands at *0%*, and we=E2=80=99ve closed the record in the trac=
+ker.
+
+No action needed.
+
+=E2=80=93 Grace
+
+--0000000000008c664906414d8825
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Hi Darius,</p>
+<p>Unfortunately, the proposal for <strong>87 Victoria St, London</strong> =
+has been marked <strong>dead</strong>. Counterparty withdrew before documen=
+tation.<br>
+Probability stands at <strong>0%</strong>, and we=E2=80=99ve closed the rec=
+ord in the tracker.</p>
+<p>No action needed.</p>
+<p>=E2=80=93 Grace</p></div>
+
+--0000000000008c664906414d8825--

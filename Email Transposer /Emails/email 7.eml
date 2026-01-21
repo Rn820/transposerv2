@@ -1,0 +1,110 @@
+Delivered-To: rajanabeel507@gmail.com
+Received: by 2002:a17:907:d307:b0:b5c:443c:891a with SMTP id vg7csp1798129ejc;
+        Thu, 16 Oct 2025 14:47:25 -0700 (PDT)
+X-Received: by 2002:a05:6122:311c:b0:54a:992c:8164 with SMTP id 71dfb90a1353d-5564ee44bb2mr772451e0c.7.1760651245358;
+        Thu, 16 Oct 2025 14:47:25 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760651245; cv=none;
+        d=google.com; s=arc-20240605;
+        b=d7x/rP17PL7QipEZaITCDkyDaq8JTBbEI+7sGIkX3EPZnLE4eeYUcRs8CPrvctVqmU
+         h/yf8ouJKpjEj4YnyycBtT2zsBpLNb9QGjqmB+xy7CQH6qZqW0QkybzRmLRBggMOTpRD
+         2CkmkrlBbATzscnDrZ9iXFZkTwYHoLk7L+UM68wN2r5MLfYxNS6lVzxzZ5ocMKY2Py+Y
+         zo15EIFe41hDpsXYfkKjFZfeJ7llGIXvE69z8yp16lYzlHn50HSh1/L+OgyA2ZWblPgi
+         +8/loDmtLO2hvRAbu7VhHs79W+gGnHu4ZuA2i9lk2WnWXivmSRPcAy91ez5hqVT9mAuy
+         LJQQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=4AJKG9Jje7aCPa/N1+zPAG+Bo8qH8lCBBsRLfYTfpTQ=;
+        fh=O+nP/GOW6+NWr/j9vWCHrWBY6e6/ChF42Xi/lidmtlc=;
+        b=BJYT8CXXJM+q3nYRnLc9e2hspiO8KbEK2MWBQJuvemQS9hXDiQP+HbX4gmLEU6bJhZ
+         OeQgA6aVkrCMhzX9eufbThMDFodrQ4N4K1aFNRZ2V4YyqgTtG0VD7RfGTGL8PcF2n2tJ
+         ZbWw73Kq50OFq/NZsROaGV2/BxYB4IPQ/Xwz12tO4OmIIQ9L3P2Ff/4w9KqdxHl45+tH
+         DNZSw3zYrpgFp8GcB9uJ1lBjUYu+295y3oayYRUQFV6tpTZn0/jfwUI82xApU/m1zWub
+         Lma72wIir4iMIeoHqKe0+hE4y36RyxIjcKy67KTAcG9o7gYY2izvjL6b2oEpbbh6zRmi
+         86Fw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b="cH8OkSN/";
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <rajanabeel507802@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 71dfb90a1353d-556413c8e6esor1164239e0c.1.2025.10.16.14.47.25
+        for <RajaNabeel507@gmail.com>
+        (Google Transport Security);
+        Thu, 16 Oct 2025 14:47:25 -0700 (PDT)
+Received-SPF: pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b="cH8OkSN/";
+       spf=pass (google.com: domain of rajanabeel507802@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=rajanabeel507802@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1760651245; x=1761256045; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=4AJKG9Jje7aCPa/N1+zPAG+Bo8qH8lCBBsRLfYTfpTQ=;
+        b=cH8OkSN/qIkhkhz19LCLT9+TTqwP6nu2D0RdPlwUjVHIaAegr6c9uo+lrM7tISSrLu
+         UevLcDnGa53kpE3d61VwThFA7Qj21w22ld/P6Nw3ElOjJaVLlttRJF187SPhFsZH0lzp
+         sK/EnzzTejZBD2rZN4NbU9WfKikmcCFKtyOfzw7I9SENnKrAeSxB+tyZ5V9TtqGecP4I
+         8JQqoceRlJUag/NhnZpyfDvCgbHZ/ce6h/rnJmgFBcAO7I6D/bi59nYQph9Zl70HV1RA
+         7E4aGHCqVKZqgMloex026z0jULvC/bncTCytLsw/yBZkWoLiJzks8DY631bwGTX5GUAC
+         IQMQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1760651245; x=1761256045;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=4AJKG9Jje7aCPa/N1+zPAG+Bo8qH8lCBBsRLfYTfpTQ=;
+        b=JrH6FhvFZPMyDkXtqDAgWv/n1iiAEYk+OGrxs+BdBUQySaaRpqs7hpMBmIl41EW6nM
+         fx3lLqeMjZ7ugpq5exvj/a7yIBi2+5hu4HmK6iFO+bCL8roV7geRdAYuK3E3UqoQ5WWJ
+         Mcb3FP7GLjYy356HM4ZffrVQWmhfk1lSClTlqRPPlFs755C6DPn4LkXK7aNMciWDehac
+         tR9exkTjUTWxY7Py4k64UBFQm/EuHv/r1/XVbw9dqrT22GVejMCWJz4pxOkb5Hk8QJGy
+         F09LQ2YkW1htRvqI344LzFA6cnLyh9IMEKVY/JPzNoaYv2V4seFt7105WaU5ZK1NL105
+         CePQ==
+X-Gm-Message-State: AOJu0Yzh9DSkol++O3l92Qc+n6/SlUY5WIMpts5vIriKV8tt172e8wvn
+	Wad4jUhhu6HzI8zQGQniomWkMs5u5k1dNX/oKXQ/reQ9JO2NSeeFElYeQ+Lly8OSWgSLNjXJ972
+	dsiHIA2aRC2QprrlsAOhV7o57dXogTl3znANP
+X-Gm-Gg: ASbGncuRrHi5KV1L5qyAztNQdbxak55k4Ms5yPDfKZo5yRVsB0vTiCVVvarBuOJaavi
+	u+Hbz0E96GCeyzKNs0Aj3H/sz2/yArFDKrrAu9v0lD5iPt/iEA7iDnh8BJAXiudzxL7opUHWcuE
+	B27R28dBwsW7I74AKin6yN2QSTa0TmALRS124XIXtbrEbqXP6Ox6WoqI8XS9TdcQJObCrHwwBOJ
+	1sJiza961x8/VXRqcjptLPWnF/zOXb+UKOiR/FLtv0mk3Pck18wQ12hlqXLwQ==
+X-Google-Smtp-Source: AGHT+IGPcHrK7meR7GYGDYyu5OCazWdDecXuheL4EAfNKNV6CVT8S4Mu9Rs9Uvd0hRtsdagX1GzRzkBTpO0izP6CJFQ=
+X-Received: by 2002:a05:6122:32c9:b0:54c:6e3:88 with SMTP id
+ 71dfb90a1353d-5564ee20ec4mr884465e0c.4.1760651244763; Thu, 16 Oct 2025
+ 14:47:24 -0700 (PDT)
+MIME-Version: 1.0
+From: Raja Nabeel <rajanabeel507802@gmail.com>
+Date: Thu, 16 Oct 2025 22:47:14 +0100
+X-Gm-Features: AS18NWDPlAN6n3mkKugpDDGJJjzdXZWRHKFAESt8SXugl0Q3Tc5r3bFQbHraDMY
+Message-ID: <CAFwu1xnT-0kOqo1PwX+3iapoM-C-JjTn7pqk_RuQ4TEZXAUGHg@mail.gmail.com>
+Subject: email 7
+To: "RajaNabeel507@gmail.com" <RajaNabeel507@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000047ec506414d90ac"
+
+--000000000000047ec506414d90ac
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Grace,
+
+We=E2=80=99re currently *under review* for *9 Victoria St, London*. The com=
+pliance
+feedback came in clean, so we should be able to push this to *75%* within
+the week. I=E2=80=99ll confirm once the updated documentation is approved.
+
+Kind regards,
+Lena
+
+--000000000000047ec506414d90ac
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><p>Dear Grace,</p>
+<p>We=E2=80=99re currently <strong>under review</strong> for <strong>9 Vict=
+oria St, London</strong>. The compliance feedback came in clean, so we shou=
+ld be able to push this to <strong>75%</strong> within the week. I=E2=80=99=
+ll confirm once the updated documentation is approved.</p>
+<p>Kind regards,<br>
+Lena</p></div>
+
+--000000000000047ec506414d90ac--
